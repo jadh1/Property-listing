@@ -493,3 +493,11 @@ pnpm seed:clean   # Clean and reseed
 ---
 
 
+
+
+## Product and engineering overview
+
+Property-listing is a real estate technology (PropTech) application for homebuyers and agents. It combines searchable property listings, interactive maps, saved properties, agent dashboards and lead management. The architecture uses Next.js, React, TypeScript, Sanity CMS, Clerk and Mapbox.
+
+The project illustrates marketplace software, content-driven applications, subscription workflows and real estate lead management. See the feature and setup sections above for implementation details.
+
